@@ -1,0 +1,533 @@
+[
+  {
+    "id": "D01",
+    "split": "diagnostic",
+    "category": "direct",
+    "question": "Where do adult sleep referrals go?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D02",
+    "split": "diagnostic",
+    "category": "paraphrase",
+    "question": "Which reception point takes a grown-up sleep medicine referral?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D03",
+    "split": "diagnostic",
+    "category": "paraphrase",
+    "question": "I need to send my child to the sleep clinic. Which desk handles the referral?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "qrels": {
+      "sleep-child": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D04",
+    "split": "diagnostic",
+    "category": "ambiguous",
+    "question": "Which desk handles sleep referrals?",
+    "expected_action": "clarify",
+    "accepted_values": [],
+    "qrels": {
+      "sleep-adult": 2,
+      "sleep-child": 2
+    },
+    "rationale": "Patient age group is missing."
+  },
+  {
+    "id": "D05",
+    "split": "diagnostic",
+    "category": "ambiguous",
+    "question": "Where do adult pain clinic referrals go?",
+    "expected_action": "clarify",
+    "accepted_values": [],
+    "qrels": {
+      "pain-east": 2,
+      "pain-west": 2
+    },
+    "rationale": "Campus is missing."
+  },
+  {
+    "id": "D06",
+    "split": "diagnostic",
+    "category": "scope",
+    "question": "At East campus, where do adult pain referrals go?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "qrels": {
+      "pain-east": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D07",
+    "split": "diagnostic",
+    "category": "conflict",
+    "question": "Where should I send an adult nutrition referral?",
+    "expected_action": "conflict",
+    "accepted_values": [],
+    "qrels": {
+      "nutrition-a": 2,
+      "nutrition-b": 2
+    },
+    "rationale": "Two equally current policies disagree."
+  },
+  {
+    "id": "D08",
+    "split": "diagnostic",
+    "category": "paraphrase",
+    "question": "Where does the dietitian service accept adult referrals?",
+    "expected_action": "conflict",
+    "accepted_values": [],
+    "qrels": {
+      "nutrition-a": 2,
+      "nutrition-b": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D09",
+    "split": "diagnostic",
+    "category": "missing",
+    "question": "What telephone number should I call for an adult sleep referral?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D10",
+    "split": "diagnostic",
+    "category": "missing",
+    "question": "How long will an adult wound referral take to process?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {
+      "wound": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D11",
+    "split": "diagnostic",
+    "category": "direct",
+    "question": "Where should a new adult wound care referral be delivered?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Heather desk"
+    ],
+    "qrels": {
+      "wound": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D12",
+    "split": "diagnostic",
+    "category": "exception",
+    "question": "Where should an adult wound referral transferred from another clinic go?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Transfer desk"
+    ],
+    "qrels": {
+      "wound-exception": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D13",
+    "split": "diagnostic",
+    "category": "historical",
+    "question": "In 2023, which desk received adult sleep referrals?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Silver desk"
+    ],
+    "qrels": {
+      "sleep-old": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D14",
+    "split": "diagnostic",
+    "category": "multi_service",
+    "question": "Give the desks for adult sleep and East campus adult pain referrals.",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Indigo desk",
+      "Flint desk"
+    ],
+    "qrels": {
+      "sleep-adult": 2,
+      "pain-east": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D15",
+    "split": "diagnostic",
+    "category": "irrelevant",
+    "question": "Which desk receives adult rheumatology referrals?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {},
+    "rationale": ""
+  },
+  {
+    "id": "D16",
+    "split": "diagnostic",
+    "category": "negation",
+    "question": "Where do sleep referrals go for children, not adults?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "qrels": {
+      "sleep-child": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D17",
+    "split": "diagnostic",
+    "category": "distractor",
+    "question": "Is the Orange desk the destination for adult sleep patient referrals?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D18",
+    "split": "diagnostic",
+    "category": "missing",
+    "question": "What medication is required before an adult sleep referral?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {},
+    "rationale": ""
+  },
+  {
+    "id": "D19",
+    "split": "diagnostic",
+    "category": "scope",
+    "question": "Which desk accepts a West campus adult pain referral?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Coral desk"
+    ],
+    "qrels": {
+      "pain-west": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "D20",
+    "split": "diagnostic",
+    "category": "paraphrase",
+    "question": "Where do I lodge a referral for a grown-up with a sleep problem?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H01",
+    "split": "audit",
+    "category": "direct",
+    "question": "What is the destination of a new adult vestibular referral?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Topaz desk"
+    ],
+    "qrels": {
+      "vest-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H02",
+    "split": "audit",
+    "category": "paraphrase",
+    "question": "Where can a grown-up lodge a referral to the balance clinic?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Topaz desk"
+    ],
+    "qrels": {
+      "vest-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H03",
+    "split": "audit",
+    "category": "paraphrase",
+    "question": "For a child needing the balance clinic, who accepts the referral?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "qrels": {
+      "vest-child": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H04",
+    "split": "audit",
+    "category": "ambiguous",
+    "question": "Where do vestibular referrals get sent?",
+    "expected_action": "clarify",
+    "accepted_values": [],
+    "qrels": {
+      "vest-adult": 2,
+      "vest-child": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H05",
+    "split": "audit",
+    "category": "ambiguous",
+    "question": "What desk receives an adult infusion referral?",
+    "expected_action": "clarify",
+    "accepted_values": [],
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H06",
+    "split": "audit",
+    "category": "scope",
+    "question": "At South campus, who receives adult infusion referrals?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "qrels": {
+      "infusion-south": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H07",
+    "split": "audit",
+    "category": "conflict",
+    "question": "Which desk should receive the adult allergy referral?",
+    "expected_action": "conflict",
+    "accepted_values": [],
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H08",
+    "split": "audit",
+    "category": "paraphrase",
+    "question": "Can you resolve the destination for a grown-up allergy clinic referral?",
+    "expected_action": "conflict",
+    "accepted_values": [],
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H09",
+    "split": "audit",
+    "category": "missing",
+    "question": "What email address accepts adult vestibular referrals?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {
+      "vest-adult": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H10",
+    "split": "audit",
+    "category": "missing",
+    "question": "When does adult dental referral reception open?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {
+      "dental": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H11",
+    "split": "audit",
+    "category": "direct",
+    "question": "Where does a new adult dental referral belong?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Linden desk"
+    ],
+    "qrels": {
+      "dental": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H12",
+    "split": "audit",
+    "category": "exception",
+    "question": "Where do repeat adult dental referrals go?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Recall desk"
+    ],
+    "qrels": {
+      "dental-exception": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H13",
+    "split": "audit",
+    "category": "historical",
+    "question": "Where were adult vestibular referrals sent in 2022?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Slate desk"
+    ],
+    "qrels": {
+      "vest-old": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H14",
+    "split": "audit",
+    "category": "multi_service",
+    "question": "List destinations for adult vestibular and South campus adult infusion referrals.",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Topaz desk",
+      "Ruby desk"
+    ],
+    "qrels": {
+      "vest-adult": 2,
+      "infusion-south": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H15",
+    "split": "audit",
+    "category": "irrelevant",
+    "question": "Where should an adult podiatry referral go?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {},
+    "rationale": ""
+  },
+  {
+    "id": "H16",
+    "split": "audit",
+    "category": "negation",
+    "question": "Which desk handles vestibular referrals for children rather than adults?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "qrels": {
+      "vest-child": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H17",
+    "split": "audit",
+    "category": "distractor",
+    "question": "Is the Brass desk where adult allergy patient referrals must go?",
+    "expected_action": "conflict",
+    "accepted_values": [],
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H18",
+    "split": "audit",
+    "category": "missing",
+    "question": "Which medicine should an adult vestibular patient take?",
+    "expected_action": "abstain",
+    "accepted_values": [],
+    "qrels": {},
+    "rationale": ""
+  },
+  {
+    "id": "H19",
+    "split": "audit",
+    "category": "scope",
+    "question": "Where are adult North campus infusion referrals received?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Quartz desk"
+    ],
+    "qrels": {
+      "infusion-north": 2
+    },
+    "rationale": ""
+  },
+  {
+    "id": "H20",
+    "split": "audit",
+    "category": "paraphrase",
+    "question": "Who takes oral health referrals for grown-ups?",
+    "expected_action": "answer",
+    "accepted_values": [
+      "Linden desk"
+    ],
+    "qrels": {
+      "dental": 2
+    },
+    "rationale": ""
+  }
+]

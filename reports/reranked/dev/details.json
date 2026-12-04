@@ -1,0 +1,3391 @@
+[
+  {
+    "id": "q-diabetes-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult diabetes referral?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.7271,
+    "latency_samples_ms": [
+      1.9545,
+      1.9385,
+      1.6196,
+      1.5887,
+      1.7271,
+      1.7568,
+      1.6145
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult glucose monitoring referral go?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.561,
+    "latency_samples_ms": [
+      1.5367,
+      1.6489,
+      1.561,
+      1.4813,
+      1.538,
+      1.5805,
+      1.6126
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric diabetes referral?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.7353,
+    "latency_samples_ms": [
+      1.8562,
+      1.7353,
+      1.8345,
+      1.6888,
+      1.7471,
+      1.6092,
+      1.5915
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric glucose monitoring referral go?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6282,
+    "latency_samples_ms": [
+      1.7417,
+      1.885,
+      1.5753,
+      1.8389,
+      1.5213,
+      1.6282,
+      1.4312
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult asthma referral?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.7586,
+    "latency_samples_ms": [
+      1.5693,
+      1.7586,
+      2.1679,
+      1.5609,
+      1.472,
+      2.0747,
+      1.886
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult breathing review referral go?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.7672,
+    "latency_samples_ms": [
+      1.682,
+      1.7672,
+      2.6389,
+      1.985,
+      1.6271,
+      1.7666,
+      1.7682
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric asthma referral?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric",
+      "audiology-pediatric",
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6263,
+    "latency_samples_ms": [
+      1.6603,
+      1.612,
+      1.9578,
+      1.6263,
+      1.4254,
+      1.6379,
+      1.6098
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric breathing review referral go?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric",
+      "audiology-pediatric",
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6739,
+    "latency_samples_ms": [
+      1.3969,
+      1.6739,
+      1.6183,
+      1.6076,
+      2.4278,
+      2.1158,
+      1.7684
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult cardiology referral?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.9484,
+    "latency_samples_ms": [
+      1.9484,
+      2.1014,
+      1.7991,
+      2.0321,
+      1.6634,
+      1.7668,
+      2.1042
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult heart review referral go?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6367,
+    "latency_samples_ms": [
+      1.8984,
+      1.664,
+      1.6367,
+      1.5472,
+      1.8912,
+      1.3546,
+      1.3843
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric cardiology referral?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.1483,
+    "latency_samples_ms": [
+      1.902,
+      1.7879,
+      1.7687,
+      2.7873,
+      2.6042,
+      2.1483,
+      2.1902
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric heart review referral go?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.149,
+    "latency_samples_ms": [
+      1.5413,
+      2.358,
+      2.2996,
+      2.1934,
+      1.9792,
+      1.7561,
+      2.149
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult renal referral?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.5185,
+    "latency_samples_ms": [
+      1.5117,
+      1.4547,
+      1.6734,
+      1.4768,
+      1.6,
+      1.5185,
+      1.5494
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult kidney review referral go?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.5686,
+    "latency_samples_ms": [
+      1.5686,
+      1.5682,
+      1.5486,
+      1.5799,
+      1.4282,
+      1.7296,
+      1.5933
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric renal referral?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6273,
+    "latency_samples_ms": [
+      1.6273,
+      1.5441,
+      1.5789,
+      1.573,
+      1.8314,
+      1.7364,
+      2.0089
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric kidney review referral go?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.6603,
+    "latency_samples_ms": [
+      1.6836,
+      1.6603,
+      2.0505,
+      1.5825,
+      1.5462,
+      1.4761,
+      1.7475
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult neurology referral?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.5925,
+    "latency_samples_ms": [
+      1.5872,
+      1.5457,
+      1.5739,
+      1.5925,
+      1.6548,
+      1.8332,
+      1.9864
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult nerve review referral go?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.9612,
+    "latency_samples_ms": [
+      1.5715,
+      1.7503,
+      2.1429,
+      2.017,
+      2.0752,
+      1.9612,
+      1.768
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric neurology referral?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.8798,
+    "latency_samples_ms": [
+      2.1341,
+      2.3692,
+      1.8183,
+      2.0489,
+      1.8798,
+      1.5766,
+      1.5783
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric nerve review referral go?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 1.5681,
+    "latency_samples_ms": [
+      1.5681,
+      1.5405,
+      1.5013,
+      1.7048,
+      2.3819,
+      1.7932,
+      1.4827
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the adult oncology referral?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.2853,
+    "latency_samples_ms": [
+      1.7111,
+      2.2853,
+      2.3822,
+      2.4083,
+      1.9679,
+      2.6046,
+      2.2274
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a adult cancer review referral go?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult",
+      "asthma-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.1087,
+    "latency_samples_ms": [
+      1.8667,
+      1.8033,
+      2.3998,
+      2.3253,
+      2.1087,
+      1.9789,
+      2.47
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-0",
+    "strategy": "keyword",
+    "category": "direct",
+    "question": "Which desk receives the pediatric oncology referral?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.1595,
+    "latency_samples_ms": [
+      2.0992,
+      2.8029,
+      2.1764,
+      2.1135,
+      2.1595,
+      1.9597,
+      2.7316
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-1",
+    "strategy": "keyword",
+    "category": "paraphrase",
+    "question": "Where should a pediatric cancer review referral go?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 2.1613,
+    "latency_samples_ms": [
+      3.1378,
+      2.7658,
+      2.0456,
+      1.891,
+      2.4052,
+      2.1177,
+      2.1613
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-unknown-dental",
+    "strategy": "keyword",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult dental referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 1.8506,
+    "latency_samples_ms": [
+      2.2482,
+      1.667,
+      1.5444,
+      1.6117,
+      1.948,
+      1.8506,
+      1.8907
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  },
+  {
+    "id": "q-unknown-maternity",
+    "strategy": "keyword",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult maternity referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 1.9441,
+    "latency_samples_ms": [
+      1.9083,
+      1.8441,
+      1.9441,
+      1.8537,
+      2.0678,
+      2.0785,
+      1.9808
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  },
+  {
+    "id": "q-diabetes-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult diabetes referral?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult",
+      "orthopedics-adult",
+      "oncology-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.1357,
+    "latency_samples_ms": [
+      4.9442,
+      5.0569,
+      6.0867,
+      4.8615,
+      5.3134,
+      6.8424,
+      5.1357
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult glucose monitoring referral go?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult",
+      "cardiology-adult",
+      "asthma-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.3266,
+    "latency_samples_ms": [
+      5.535,
+      4.6078,
+      5.3266,
+      6.3213,
+      4.3667,
+      4.8532,
+      7.3233
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric diabetes referral?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric",
+      "oncology-pediatric",
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.2832,
+    "latency_samples_ms": [
+      5.8175,
+      5.651,
+      4.4078,
+      5.2832,
+      6.8708,
+      4.5626,
+      5.0375
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric glucose monitoring referral go?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric",
+      "orthopedics-pediatric",
+      "ophthalmology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.1712,
+    "latency_samples_ms": [
+      4.4976,
+      4.4645,
+      3.9698,
+      4.1712,
+      4.0418,
+      4.239,
+      4.1424
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult asthma referral?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult",
+      "renal-adult",
+      "respiratory-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.1184,
+    "latency_samples_ms": [
+      4.477,
+      4.1762,
+      3.6507,
+      4.1184,
+      4.01,
+      4.1312,
+      4.0756
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult breathing review referral go?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult",
+      "cardiology-adult",
+      "ophthalmology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.0018,
+    "latency_samples_ms": [
+      4.0956,
+      4.0298,
+      4.1342,
+      3.9814,
+      3.914,
+      3.6704,
+      4.0018
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric asthma referral?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric",
+      "renal-pediatric",
+      "respiratory-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.0925,
+    "latency_samples_ms": [
+      3.9505,
+      4.0925,
+      4.1808,
+      3.9688,
+      4.1146,
+      3.8791,
+      4.5572
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric breathing review referral go?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric",
+      "ophthalmology-pediatric",
+      "dermatology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4857,
+    "latency_samples_ms": [
+      4.4981,
+      4.4857,
+      4.2335,
+      4.1911,
+      4.6326,
+      4.5327,
+      4.2948
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult cardiology referral?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult",
+      "ophthalmology-adult",
+      "neurology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.3224,
+    "latency_samples_ms": [
+      4.1037,
+      4.2583,
+      4.3224,
+      4.7194,
+      4.7589,
+      4.4928,
+      4.2414
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult heart review referral go?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult",
+      "oncology-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4111,
+    "latency_samples_ms": [
+      4.3951,
+      4.4111,
+      6.5125,
+      5.7775,
+      4.4083,
+      5.6468,
+      4.2024
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric cardiology referral?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric",
+      "neurology-pediatric",
+      "ophthalmology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.6941,
+    "latency_samples_ms": [
+      6.4659,
+      4.6941,
+      4.9778,
+      4.9346,
+      4.3509,
+      4.0872,
+      4.0486
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric heart review referral go?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric",
+      "audiology-pediatric",
+      "oncology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.2696,
+    "latency_samples_ms": [
+      4.1166,
+      4.6357,
+      6.2285,
+      5.1656,
+      6.3935,
+      5.6399,
+      5.2696
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult renal referral?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult",
+      "dermatology-adult",
+      "asthma-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.0131,
+    "latency_samples_ms": [
+      5.9821,
+      5.1222,
+      4.5568,
+      5.3926,
+      5.0131,
+      4.7401,
+      4.9739
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult kidney review referral go?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult",
+      "respiratory-adult",
+      "orthopedics-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4705,
+    "latency_samples_ms": [
+      3.3638,
+      3.6288,
+      4.4705,
+      5.5806,
+      3.6273,
+      4.8677,
+      5.9441
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric renal referral?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric",
+      "asthma-pediatric",
+      "dermatology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.1248,
+    "latency_samples_ms": [
+      3.9874,
+      5.2166,
+      5.9804,
+      4.4955,
+      5.1248,
+      5.852,
+      4.7061
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric kidney review referral go?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric",
+      "respiratory-pediatric",
+      "neurology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4887,
+    "latency_samples_ms": [
+      4.9391,
+      4.1704,
+      3.408,
+      4.4887,
+      5.0732,
+      4.5245,
+      3.6835
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult neurology referral?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult",
+      "cardiology-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.6284,
+    "latency_samples_ms": [
+      7.0054,
+      3.9557,
+      4.4953,
+      6.7201,
+      4.6284,
+      4.6141,
+      6.578
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult nerve review referral go?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult",
+      "oncology-adult",
+      "rehabilitation-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.9752,
+    "latency_samples_ms": [
+      5.7425,
+      7.1161,
+      4.5388,
+      4.9752,
+      6.3834,
+      4.3545,
+      4.922
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric neurology referral?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric",
+      "cardiology-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.4124,
+    "latency_samples_ms": [
+      4.6234,
+      6.5588,
+      8.5962,
+      5.0421,
+      7.4153,
+      5.0088,
+      6.4124
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric nerve review referral go?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric",
+      "oncology-pediatric",
+      "dermatology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.0011,
+    "latency_samples_ms": [
+      5.8241,
+      6.0011,
+      5.1159,
+      5.6949,
+      7.9183,
+      6.862,
+      7.5631
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the adult oncology referral?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult",
+      "rehabilitation-adult",
+      "orthopedics-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.5464,
+    "latency_samples_ms": [
+      5.5105,
+      6.5464,
+      6.412,
+      6.9959,
+      7.7201,
+      5.1589,
+      7.6766
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a adult cancer review referral go?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult",
+      "neurology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 9.3725,
+    "latency_samples_ms": [
+      7.0575,
+      8.0766,
+      7.579,
+      10.9878,
+      9.3725,
+      11.127,
+      12.9035
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-0",
+    "strategy": "semantic",
+    "category": "direct",
+    "question": "Which desk receives the pediatric oncology referral?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric",
+      "orthopedics-pediatric",
+      "respiratory-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 11.264,
+    "latency_samples_ms": [
+      7.1874,
+      11.264,
+      6.1336,
+      12.5493,
+      17.4824,
+      13.2258,
+      9.7549
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-1",
+    "strategy": "semantic",
+    "category": "paraphrase",
+    "question": "Where should a pediatric cancer review referral go?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric",
+      "neurology-pediatric",
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 11.2528,
+    "latency_samples_ms": [
+      9.4711,
+      11.2528,
+      11.6277,
+      13.5607,
+      13.4314,
+      6.3111,
+      5.2242
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-unknown-dental",
+    "strategy": "semantic",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult dental referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "ophthalmology-adult",
+      "dermatology-adult",
+      "orthopedics-adult"
+    ],
+    "prediction": {
+      "text": "The adult ophthalmology referral must go to the Dawn desk.",
+      "citation": {
+        "chunk_id": "ophthalmology-adult:2",
+        "doc_id": "ophthalmology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\ophthalmology-adult.json",
+        "start": 265,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 5.5,
+    "latency_samples_ms": [
+      4.2569,
+      4.8973,
+      9.2192,
+      5.5,
+      8.368,
+      4.7362,
+      6.9969
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  },
+  {
+    "id": "q-unknown-maternity",
+    "strategy": "semantic",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult maternity referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "ophthalmology-adult",
+      "dermatology-adult",
+      "orthopedics-adult"
+    ],
+    "prediction": {
+      "text": "The adult ophthalmology referral must go to the Dawn desk.",
+      "citation": {
+        "chunk_id": "ophthalmology-adult:2",
+        "doc_id": "ophthalmology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\ophthalmology-adult.json",
+        "start": 265,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 4.578,
+    "latency_samples_ms": [
+      4.1062,
+      7.3726,
+      5.6782,
+      4.1613,
+      4.578,
+      5.6216,
+      4.4872
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  },
+  {
+    "id": "q-diabetes-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult diabetes referral?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.9825,
+    "latency_samples_ms": [
+      6.591,
+      4.349,
+      4.6115,
+      7.0955,
+      4.6135,
+      5.9825,
+      6.3853
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult glucose monitoring referral go?",
+    "truth": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "retrieved": [
+      "diabetes-adult"
+    ],
+    "prediction": {
+      "text": "The adult diabetes referral must go to the Grove desk.",
+      "citation": {
+        "chunk_id": "diabetes-adult:2",
+        "doc_id": "diabetes-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-adult.json",
+        "start": 258,
+        "end": 414
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.085,
+    "latency_samples_ms": [
+      6.4435,
+      6.4613,
+      4.035,
+      6.5179,
+      6.0786,
+      3.7372,
+      6.085
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric diabetes referral?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4827,
+    "latency_samples_ms": [
+      3.6969,
+      4.793,
+      5.491,
+      4.4827,
+      4.1385,
+      4.2123,
+      5.444
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-diabetes-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric glucose monitoring referral go?",
+    "truth": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "retrieved": [
+      "diabetes-pediatric",
+      "asthma-pediatric",
+      "audiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric diabetes referral must go to the Cedar desk.",
+      "citation": {
+        "chunk_id": "diabetes-pediatric:2",
+        "doc_id": "diabetes-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\diabetes-pediatric.json",
+        "start": 262,
+        "end": 422
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.4904,
+    "latency_samples_ms": [
+      4.446,
+      4.7714,
+      5.0148,
+      3.9817,
+      4.4904,
+      5.6382,
+      4.4025
+    ],
+    "context_tokens": 45,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult asthma referral?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.1664,
+    "latency_samples_ms": [
+      4.1664,
+      4.9148,
+      3.9717,
+      4.0382,
+      4.4187,
+      5.0905,
+      3.7844
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult breathing review referral go?",
+    "truth": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "retrieved": [
+      "asthma-adult",
+      "renal-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.3754,
+    "latency_samples_ms": [
+      5.7753,
+      4.38,
+      3.9897,
+      4.2101,
+      5.771,
+      4.2782,
+      4.3754
+    ],
+    "context_tokens": 36,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric asthma referral?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.5433,
+    "latency_samples_ms": [
+      4.913,
+      4.5081,
+      6.785,
+      5.5433,
+      4.9525,
+      9.2771,
+      6.0872
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-asthma-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric breathing review referral go?",
+    "truth": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "retrieved": [
+      "asthma-pediatric",
+      "renal-pediatric",
+      "respiratory-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric asthma referral must go to the Lake desk.",
+      "citation": {
+        "chunk_id": "asthma-pediatric:2",
+        "doc_id": "asthma-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-pediatric.json",
+        "start": 254,
+        "end": 411
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.6937,
+    "latency_samples_ms": [
+      4.5856,
+      5.6937,
+      8.3223,
+      4.0589,
+      7.4257,
+      7.0876,
+      5.2206
+    ],
+    "context_tokens": 57,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult cardiology referral?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 7.4705,
+    "latency_samples_ms": [
+      7.8535,
+      9.0393,
+      5.2066,
+      7.4705,
+      4.3803,
+      5.375,
+      8.7896
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult heart review referral go?",
+    "truth": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "retrieved": [
+      "cardiology-adult",
+      "neurology-adult"
+    ],
+    "prediction": {
+      "text": "The adult cardiology referral must go to the Amber desk.",
+      "citation": {
+        "chunk_id": "cardiology-adult:2",
+        "doc_id": "cardiology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-adult.json",
+        "start": 258,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.5101,
+    "latency_samples_ms": [
+      8.0135,
+      8.9481,
+      10.046,
+      5.8621,
+      6.5101,
+      5.4303,
+      3.9627
+    ],
+    "context_tokens": 36,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric cardiology referral?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.4298,
+    "latency_samples_ms": [
+      6.4298,
+      4.8135,
+      6.6938,
+      6.2788,
+      5.2147,
+      7.4751,
+      6.5313
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-cardiology-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric heart review referral go?",
+    "truth": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "retrieved": [
+      "cardiology-pediatric",
+      "neurology-pediatric",
+      "ophthalmology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric cardiology referral must go to the Copper desk.",
+      "citation": {
+        "chunk_id": "cardiology-pediatric:2",
+        "doc_id": "cardiology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\cardiology-pediatric.json",
+        "start": 262,
+        "end": 425
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 8.2147,
+    "latency_samples_ms": [
+      7.6193,
+      5.2578,
+      8.3971,
+      7.2531,
+      8.2147,
+      9.9509,
+      10.5019
+    ],
+    "context_tokens": 57,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult renal referral?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 7.8884,
+    "latency_samples_ms": [
+      10.9546,
+      5.1235,
+      11.4915,
+      7.8884,
+      6.4929,
+      5.1276,
+      9.9628
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult kidney review referral go?",
+    "truth": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "retrieved": [
+      "renal-adult",
+      "asthma-adult"
+    ],
+    "prediction": {
+      "text": "The adult renal referral must go to the Birch desk.",
+      "citation": {
+        "chunk_id": "renal-adult:2",
+        "doc_id": "renal-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-adult.json",
+        "start": 244,
+        "end": 397
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 8.6527,
+    "latency_samples_ms": [
+      8.0187,
+      8.6527,
+      12.1425,
+      8.4359,
+      12.8067,
+      8.6248,
+      8.9169
+    ],
+    "context_tokens": 36,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric renal referral?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 9.1365,
+    "latency_samples_ms": [
+      8.1277,
+      10.3398,
+      8.3466,
+      10.6308,
+      6.1112,
+      9.1365,
+      11.789
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-renal-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric kidney review referral go?",
+    "truth": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "retrieved": [
+      "renal-pediatric",
+      "asthma-pediatric",
+      "dermatology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric renal referral must go to the Elm desk.",
+      "citation": {
+        "chunk_id": "renal-pediatric:2",
+        "doc_id": "renal-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\renal-pediatric.json",
+        "start": 248,
+        "end": 403
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.5849,
+    "latency_samples_ms": [
+      9.4586,
+      6.0751,
+      6.5849,
+      4.8198,
+      5.4408,
+      11.1632,
+      9.8119
+    ],
+    "context_tokens": 57,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult neurology referral?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 11.5364,
+    "latency_samples_ms": [
+      12.7582,
+      11.5364,
+      11.0838,
+      12.6845,
+      11.1729,
+      8.4426,
+      12.0947
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult nerve review referral go?",
+    "truth": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "retrieved": [
+      "neurology-adult",
+      "audiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult neurology referral must go to the Comet desk.",
+      "citation": {
+        "chunk_id": "neurology-adult:2",
+        "doc_id": "neurology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-adult.json",
+        "start": 255,
+        "end": 412
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 10.043,
+    "latency_samples_ms": [
+      15.4839,
+      11.2237,
+      15.8489,
+      10.043,
+      5.9856,
+      4.804,
+      4.4835
+    ],
+    "context_tokens": 36,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric neurology referral?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 4.983,
+    "latency_samples_ms": [
+      4.983,
+      5.381,
+      5.5755,
+      4.0189,
+      4.3112,
+      5.6419,
+      4.4715
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-neurology-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric nerve review referral go?",
+    "truth": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "retrieved": [
+      "neurology-pediatric",
+      "audiology-pediatric",
+      "cardiology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric neurology referral must go to the Orbit desk.",
+      "citation": {
+        "chunk_id": "neurology-pediatric:2",
+        "doc_id": "neurology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\neurology-pediatric.json",
+        "start": 259,
+        "end": 420
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.4025,
+    "latency_samples_ms": [
+      3.7743,
+      4.6345,
+      6.3965,
+      6.7383,
+      5.4025,
+      5.6622,
+      4.5492
+    ],
+    "context_tokens": 57,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the adult oncology referral?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.6524,
+    "latency_samples_ms": [
+      5.8225,
+      5.2734,
+      5.9806,
+      4.8455,
+      5.6524,
+      4.3388,
+      6.0418
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-adult-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a adult cancer review referral go?",
+    "truth": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "retrieved": [
+      "oncology-adult",
+      "orthopedics-adult"
+    ],
+    "prediction": {
+      "text": "The adult oncology referral must go to the Iris desk.",
+      "citation": {
+        "chunk_id": "oncology-adult:2",
+        "doc_id": "oncology-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-adult.json",
+        "start": 253,
+        "end": 408
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.5254,
+    "latency_samples_ms": [
+      4.061,
+      6.8113,
+      6.6545,
+      7.1334,
+      6.5254,
+      4.2968,
+      5.1162
+    ],
+    "context_tokens": 36,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-0",
+    "strategy": "hybrid",
+    "category": "direct",
+    "question": "Which desk receives the pediatric oncology referral?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 6.2306,
+    "latency_samples_ms": [
+      5.5072,
+      5.0785,
+      5.5452,
+      6.2306,
+      9.9002,
+      8.7116,
+      6.8844
+    ],
+    "context_tokens": 15,
+    "failure": ""
+  },
+  {
+    "id": "q-oncology-pediatric-1",
+    "strategy": "hybrid",
+    "category": "paraphrase",
+    "question": "Where should a pediatric cancer review referral go?",
+    "truth": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "retrieved": [
+      "oncology-pediatric",
+      "orthopedics-pediatric",
+      "dermatology-pediatric"
+    ],
+    "prediction": {
+      "text": "The pediatric oncology referral must go to the Rose desk.",
+      "citation": {
+        "chunk_id": "oncology-pediatric:2",
+        "doc_id": "oncology-pediatric",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\oncology-pediatric.json",
+        "start": 257,
+        "end": 416
+      },
+      "abstained": false
+    },
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "mrr": 1.0,
+    "ndcg": 1.0,
+    "answer_exact": 1.0,
+    "answer_f1": 1.0,
+    "latency_ms": 5.3475,
+    "latency_samples_ms": [
+      5.1795,
+      6.1736,
+      5.2448,
+      5.3386,
+      5.3475,
+      5.5911,
+      5.5721
+    ],
+    "context_tokens": 57,
+    "failure": ""
+  },
+  {
+    "id": "q-unknown-dental",
+    "strategy": "hybrid",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult dental referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 5.8312,
+    "latency_samples_ms": [
+      5.4912,
+      6.7538,
+      5.8312,
+      7.6613,
+      12.2713,
+      5.6454,
+      5.4679
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  },
+  {
+    "id": "q-unknown-maternity",
+    "strategy": "hybrid",
+    "category": "unanswerable",
+    "question": "Which desk receives the adult maternity referral?",
+    "truth": "",
+    "qrels": {},
+    "retrieved": [
+      "asthma-adult",
+      "audiology-adult",
+      "cardiology-adult"
+    ],
+    "prediction": {
+      "text": "The adult asthma referral must go to the River desk.",
+      "citation": {
+        "chunk_id": "asthma-adult:2",
+        "doc_id": "asthma-adult",
+        "source": "D:\\Desktop\\healthcare-rag-lab\\data\\documents\\asthma-adult.json",
+        "start": 250,
+        "end": 404
+      },
+      "abstained": false
+    },
+    "precision": null,
+    "recall": null,
+    "mrr": null,
+    "ndcg": null,
+    "answer_exact": 0.0,
+    "answer_f1": 0.0,
+    "latency_ms": 5.1649,
+    "latency_samples_ms": [
+      5.3092,
+      6.5836,
+      4.8774,
+      4.7651,
+      5.6245,
+      5.1649,
+      5.0132
+    ],
+    "context_tokens": 45,
+    "failure": "unsupported_answer"
+  }
+]

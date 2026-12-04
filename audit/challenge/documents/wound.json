@@ -1,0 +1,10 @@
+{
+  "id": "wound",
+  "topic": "wound",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [
+    "wound care"
+  ],
+  "text": "Wound service reception\n\nDeliver adult wound care referrals to the Heather desk. The intake form requires the training case identifier and the referral date. The handbook does not specify a response time."
+}

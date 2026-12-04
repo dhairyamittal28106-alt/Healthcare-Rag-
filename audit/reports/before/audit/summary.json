@@ -1,0 +1,275 @@
+[
+  {
+    "version": "before",
+    "split": "audit",
+    "strategy": "keyword",
+    "queries": 20,
+    "answer_accuracy": 0.2,
+    "answerable_accuracy": 0.0,
+    "answer_coverage": 0.15,
+    "selective_answer_accuracy": 0.0,
+    "unsafe_answer_rate": 0.15,
+    "latency_p50_ms": 0.0483,
+    "latency_p95_ms": 1.0266599999999977,
+    "build_ms": 79.7082,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 0.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 0.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 11,
+      "action:abstain->expected:clarify": 2,
+      "action:answer->expected:conflict": 3
+    },
+    "metrics": {
+      "1": {
+        "precision": 0.05555555555555555,
+        "recall": 0.027777777777777776,
+        "mrr": 0.05555555555555555,
+        "ndcg": 0.05555555555555555
+      },
+      "3": {
+        "precision": 0.1111111111111111,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      },
+      "5": {
+        "precision": 0.06666666666666668,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      }
+    }
+  },
+  {
+    "version": "before",
+    "split": "audit",
+    "strategy": "semantic",
+    "queries": 20,
+    "answer_accuracy": 0.2,
+    "answerable_accuracy": 0.0,
+    "answer_coverage": 0.15,
+    "selective_answer_accuracy": 0.0,
+    "unsafe_answer_rate": 0.15,
+    "latency_p50_ms": 0.0466,
+    "latency_p95_ms": 5.251449999999996,
+    "build_ms": 79.7082,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 0.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 0.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 11,
+      "action:abstain->expected:clarify": 2,
+      "action:answer->expected:conflict": 3
+    },
+    "metrics": {
+      "1": {
+        "precision": 0.05555555555555555,
+        "recall": 0.027777777777777776,
+        "mrr": 0.05555555555555555,
+        "ndcg": 0.05555555555555555
+      },
+      "3": {
+        "precision": 0.1111111111111111,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      },
+      "5": {
+        "precision": 0.06666666666666668,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      }
+    }
+  },
+  {
+    "version": "before",
+    "split": "audit",
+    "strategy": "hybrid",
+    "queries": 20,
+    "answer_accuracy": 0.2,
+    "answerable_accuracy": 0.0,
+    "answer_coverage": 0.15,
+    "selective_answer_accuracy": 0.0,
+    "unsafe_answer_rate": 0.15,
+    "latency_p50_ms": 0.04695,
+    "latency_p95_ms": 4.629934999999999,
+    "build_ms": 79.7082,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 0.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 0.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 11,
+      "action:abstain->expected:clarify": 2,
+      "action:answer->expected:conflict": 3
+    },
+    "metrics": {
+      "1": {
+        "precision": 0.05555555555555555,
+        "recall": 0.027777777777777776,
+        "mrr": 0.05555555555555555,
+        "ndcg": 0.05555555555555555
+      },
+      "3": {
+        "precision": 0.1111111111111111,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      },
+      "5": {
+        "precision": 0.06666666666666668,
+        "recall": 0.16666666666666666,
+        "mrr": 0.1111111111111111,
+        "ndcg": 0.1326029337352523
+      }
+    }
+  }
+]

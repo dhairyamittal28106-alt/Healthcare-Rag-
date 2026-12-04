@@ -1,0 +1,7 @@
+{
+  "id": "dermatology-adult",
+  "topic": "dermatology",
+  "cohort": "adult",
+  "status": "current",
+  "text": "# Dermatology referral handbook\n\nThis fictional dermatology service handles skin review. Staff coordinate referral paperwork, appointments, records and scheduling for the adult population. The dermatology referral handbook describes routing responsibilities.\n\nThe adult dermatology referral must go to the Pearl desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe adult dermatology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

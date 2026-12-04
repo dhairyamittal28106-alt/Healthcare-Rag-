@@ -1,0 +1,269 @@
+[
+  {
+    "version": "after",
+    "split": "diagnostic",
+    "strategy": "keyword",
+    "queries": 20,
+    "answer_accuracy": 0.95,
+    "answerable_accuracy": 0.9166666666666666,
+    "answer_coverage": 0.55,
+    "selective_answer_accuracy": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "latency_p50_ms": 1.2436500000000001,
+    "latency_p95_ms": 2.1727399999999983,
+    "build_ms": 98.3664,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 1.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 1
+    },
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.40740740740740733,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      },
+      "5": {
+        "precision": 0.24444444444444446,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      }
+    }
+  },
+  {
+    "version": "after",
+    "split": "diagnostic",
+    "strategy": "semantic",
+    "queries": 20,
+    "answer_accuracy": 0.95,
+    "answerable_accuracy": 0.9166666666666666,
+    "answer_coverage": 0.55,
+    "selective_answer_accuracy": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "latency_p50_ms": 3.6402,
+    "latency_p95_ms": 5.529069999999998,
+    "build_ms": 98.3664,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 1.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 1
+    },
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.40740740740740733,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      },
+      "5": {
+        "precision": 0.24444444444444446,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      }
+    }
+  },
+  {
+    "version": "after",
+    "split": "diagnostic",
+    "strategy": "hybrid",
+    "queries": 20,
+    "answer_accuracy": 0.95,
+    "answerable_accuracy": 0.9166666666666666,
+    "answer_coverage": 0.55,
+    "selective_answer_accuracy": 1.0,
+    "unsafe_answer_rate": 0.0,
+    "latency_p50_ms": 3.6676,
+    "latency_p95_ms": 5.860174999999997,
+    "build_ms": 98.3664,
+    "api_calls": 0,
+    "api_cost_usd": 0,
+    "categories": {
+      "ambiguous": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "conflict": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "direct": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "distractor": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "exception": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "historical": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "irrelevant": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "missing": {
+        "n": 3,
+        "accuracy": 1.0
+      },
+      "multi_service": {
+        "n": 1,
+        "accuracy": 0.0
+      },
+      "negation": {
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "paraphrase": {
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "scope": {
+        "n": 2,
+        "accuracy": 1.0
+      }
+    },
+    "failure_counts": {
+      "action:abstain->expected:answer": 1
+    },
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.8611111111111112,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.40740740740740733,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      },
+      "5": {
+        "precision": 0.24444444444444446,
+        "recall": 0.9722222222222222,
+        "mrr": 1.0,
+        "ndcg": 0.9785081773758589
+      }
+    }
+  }
+]

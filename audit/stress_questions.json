@@ -1,0 +1,148 @@
+[
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ]
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ]
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ]
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": []
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": []
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ]
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": []
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ]
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ]
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": []
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ]
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ]
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": []
+  }
+]

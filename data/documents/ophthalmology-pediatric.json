@@ -1,0 +1,7 @@
+{
+  "id": "ophthalmology-pediatric",
+  "topic": "ophthalmology",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Ophthalmology referral handbook\n\nThis fictional ophthalmology service handles eye review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The ophthalmology referral handbook describes routing responsibilities.\n\nThe pediatric ophthalmology referral must go to the Dusk desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric ophthalmology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

@@ -1,0 +1,31 @@
+{
+  "files": {
+    "documents\\allergy-a.json": "6b118619a09fb43bca6feddb5d9d1ef6ef165694232ef5c1a3ddf1a691110bd1",
+    "documents\\allergy-b.json": "1d2f65bcfe60d45f3a6370041f17f80b990eed957143c6746131efafb2d6888b",
+    "documents\\allergy-stock.json": "5a425afdc281db9adc06d2b4d019b2e2bc403acc1ba118479efab5e5d8befba7",
+    "documents\\billing.json": "5f4a7316de49b252b7d41fe9a942e475c5ab7d466c5da80f0fc6ee0b5701ae24",
+    "documents\\dental-exception.json": "c4902fcc4ab4cafb1b7158f4bc10988eaa9c02eab8f3f69775ebdf599b17f938",
+    "documents\\dental.json": "b157fc7d9f8a7e65e805be09f318ef68644904a4fe60af4c2b36a95be8913861",
+    "documents\\infusion-north.json": "7b27f590fa6a35b4e785acee4fc7795209703ea388fb0cd7a1591ef461bcd0b5",
+    "documents\\infusion-south.json": "35105908f46b033369e8357a7bb3dc1ae2793afbcec5ee088021a1c5d71b1f76",
+    "documents\\it.json": "d1a057f71b9fb2dc3df644104537dacd394221e220861fc3c1c1aca6ccceca55",
+    "documents\\nutrition-a.json": "d8aad856c6cb76eb8a6be3d6b535304297f9dc592ecfe9f19110997d0fdf3b89",
+    "documents\\nutrition-b.json": "632018b7b842093b40da454e2602baa3712c539df115781b299c9ab89537769b",
+    "documents\\pain-east.json": "8f2e0fd0500315b135a6abc8f9976bdceabc2146ff0516fbad4dfed2f3f10d2e",
+    "documents\\pain-west.json": "e429585f38e8953713e16ae4418dad3bde719bb6199d91f752079ab9d2b6691d",
+    "documents\\parking.json": "99f5c04ef563c055bfa4cd121347af06924eaee5b69723894e8f2596f81bfbec",
+    "documents\\sleep-adult.json": "5ff43341677fee8103f69cfae11fd3dedea339e5524e1119b1b909d64ca72058",
+    "documents\\sleep-child.json": "058be7c93ac3a2bdc8d876af50a4b50b94c5a09bbb99bed65eb82fa8ae5b0ac3",
+    "documents\\sleep-old.json": "244d2a49b5a9ed353c2f41b272a94da84dc9b1fa0b09f99c6f3c996927de24a4",
+    "documents\\sleep-roster.json": "9710d602cea0ce017e92af27159ebbc7d41309922eab4a9096c348bdc5a91345",
+    "documents\\training.json": "5edff3a74d14522f0144fa1ed960ddb55af433eea98a02bc8f18c371f537c577",
+    "documents\\vest-adult.json": "4d912fded0356918ba87cc487d61bf1e25bf29ed7070963505db4c12ceb9a81f",
+    "documents\\vest-child.json": "8bfb996aed20b2d7c5f5b82771aad059a6557a0f341997e8708888f62ec528be",
+    "documents\\vest-old.json": "774b4886f8a19bdf2e509570ace68e1befc52c87052f3d264020a09850ce7459",
+    "documents\\wound-exception.json": "e601f93e64aba85d6cd37cb5584db1794448b1142a12ea6aa7638f55d9c365a8",
+    "documents\\wound.json": "68dd27b3228da400a83032e7b9eace4088cfa78b64dc4c6bc04c7778f96689c3",
+    "questions.json": "bddba084e9ff686f4cad1106cfcd7a072dc2cc1e8bc72f624e5439a805f5b7b6"
+  },
+  "protocol": "Authored before improvements. Only diagnostic results guide changes. Audit topics differ; categories deliberately overlap. Same author sees all cases: not a blinded independent validation.",
+  "evaluation": "Action correctness plus supported answer values and citations; no gold access at inference."
+}

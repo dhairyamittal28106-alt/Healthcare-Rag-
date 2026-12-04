@@ -1,0 +1,17 @@
+{
+  "label": "reranked",
+  "variant": "reranked",
+  "improved": false,
+  "split": "dev",
+  "k": 3,
+  "repeats": 7,
+  "documents": 36,
+  "chunks": 120,
+  "python": "3.13.11",
+  "numpy": "2.4.2",
+  "sklearn": "1.9.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "data_sha256": "315a20c2c2c8db33e553e5be9d83c5e82fe1932700a9fb82027531bd96ca4753",
+  "seed": 42,
+  "cost_note": "No paid APIs. Hardware, energy and developer time are not priced. Context tokens are regex word proxies, not model tokenizer counts."
+}

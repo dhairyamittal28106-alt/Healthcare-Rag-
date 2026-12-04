@@ -1,0 +1,8 @@
+{
+  "id": "wound-exception",
+  "topic": "wound",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [],
+  "text": "Wound service: transferred cases\n\nAdult wound referrals transferred from another clinic go to the Transfer desk instead of the Heather desk. This exception does not apply to new referrals."
+}

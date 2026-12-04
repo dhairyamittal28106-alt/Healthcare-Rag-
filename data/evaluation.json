@@ -1,0 +1,514 @@
+[
+  {
+    "id": "q-diabetes-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult diabetes referral?",
+    "answer": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-diabetes-adult-1",
+    "split": "dev",
+    "question": "Where should a adult glucose monitoring referral go?",
+    "answer": "The adult diabetes referral must go to the Grove desk.",
+    "qrels": {
+      "diabetes-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-diabetes-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric diabetes referral?",
+    "answer": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-diabetes-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric glucose monitoring referral go?",
+    "answer": "The pediatric diabetes referral must go to the Cedar desk.",
+    "qrels": {
+      "diabetes-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-asthma-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult asthma referral?",
+    "answer": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-asthma-adult-1",
+    "split": "dev",
+    "question": "Where should a adult breathing review referral go?",
+    "answer": "The adult asthma referral must go to the River desk.",
+    "qrels": {
+      "asthma-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-asthma-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric asthma referral?",
+    "answer": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-asthma-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric breathing review referral go?",
+    "answer": "The pediatric asthma referral must go to the Lake desk.",
+    "qrels": {
+      "asthma-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-cardiology-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult cardiology referral?",
+    "answer": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-cardiology-adult-1",
+    "split": "dev",
+    "question": "Where should a adult heart review referral go?",
+    "answer": "The adult cardiology referral must go to the Amber desk.",
+    "qrels": {
+      "cardiology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-cardiology-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric cardiology referral?",
+    "answer": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-cardiology-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric heart review referral go?",
+    "answer": "The pediatric cardiology referral must go to the Copper desk.",
+    "qrels": {
+      "cardiology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-renal-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult renal referral?",
+    "answer": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-renal-adult-1",
+    "split": "dev",
+    "question": "Where should a adult kidney review referral go?",
+    "answer": "The adult renal referral must go to the Birch desk.",
+    "qrels": {
+      "renal-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-renal-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric renal referral?",
+    "answer": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-renal-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric kidney review referral go?",
+    "answer": "The pediatric renal referral must go to the Elm desk.",
+    "qrels": {
+      "renal-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-neurology-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult neurology referral?",
+    "answer": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-neurology-adult-1",
+    "split": "dev",
+    "question": "Where should a adult nerve review referral go?",
+    "answer": "The adult neurology referral must go to the Comet desk.",
+    "qrels": {
+      "neurology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-neurology-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric neurology referral?",
+    "answer": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-neurology-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric nerve review referral go?",
+    "answer": "The pediatric neurology referral must go to the Orbit desk.",
+    "qrels": {
+      "neurology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-oncology-adult-0",
+    "split": "dev",
+    "question": "Which desk receives the adult oncology referral?",
+    "answer": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-oncology-adult-1",
+    "split": "dev",
+    "question": "Where should a adult cancer review referral go?",
+    "answer": "The adult oncology referral must go to the Iris desk.",
+    "qrels": {
+      "oncology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-oncology-pediatric-0",
+    "split": "dev",
+    "question": "Which desk receives the pediatric oncology referral?",
+    "answer": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-oncology-pediatric-1",
+    "split": "dev",
+    "question": "Where should a pediatric cancer review referral go?",
+    "answer": "The pediatric oncology referral must go to the Rose desk.",
+    "qrels": {
+      "oncology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-orthopedics-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult orthopedics referral?",
+    "answer": "The adult orthopedics referral must go to the Maple desk.",
+    "qrels": {
+      "orthopedics-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-orthopedics-adult-1",
+    "split": "test",
+    "question": "Where should a adult bone review referral go?",
+    "answer": "The adult orthopedics referral must go to the Maple desk.",
+    "qrels": {
+      "orthopedics-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-orthopedics-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric orthopedics referral?",
+    "answer": "The pediatric orthopedics referral must go to the Oak desk.",
+    "qrels": {
+      "orthopedics-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-orthopedics-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric bone review referral go?",
+    "answer": "The pediatric orthopedics referral must go to the Oak desk.",
+    "qrels": {
+      "orthopedics-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-dermatology-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult dermatology referral?",
+    "answer": "The adult dermatology referral must go to the Pearl desk.",
+    "qrels": {
+      "dermatology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-dermatology-adult-1",
+    "split": "test",
+    "question": "Where should a adult skin review referral go?",
+    "answer": "The adult dermatology referral must go to the Pearl desk.",
+    "qrels": {
+      "dermatology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-dermatology-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric dermatology referral?",
+    "answer": "The pediatric dermatology referral must go to the Opal desk.",
+    "qrels": {
+      "dermatology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-dermatology-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric skin review referral go?",
+    "answer": "The pediatric dermatology referral must go to the Opal desk.",
+    "qrels": {
+      "dermatology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-respiratory-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult respiratory referral?",
+    "answer": "The adult respiratory referral must go to the Cloud desk.",
+    "qrels": {
+      "respiratory-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-respiratory-adult-1",
+    "split": "test",
+    "question": "Where should a adult lung review referral go?",
+    "answer": "The adult respiratory referral must go to the Cloud desk.",
+    "qrels": {
+      "respiratory-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-respiratory-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric respiratory referral?",
+    "answer": "The pediatric respiratory referral must go to the Sky desk.",
+    "qrels": {
+      "respiratory-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-respiratory-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric lung review referral go?",
+    "answer": "The pediatric respiratory referral must go to the Sky desk.",
+    "qrels": {
+      "respiratory-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-ophthalmology-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult ophthalmology referral?",
+    "answer": "The adult ophthalmology referral must go to the Dawn desk.",
+    "qrels": {
+      "ophthalmology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-ophthalmology-adult-1",
+    "split": "test",
+    "question": "Where should a adult eye review referral go?",
+    "answer": "The adult ophthalmology referral must go to the Dawn desk.",
+    "qrels": {
+      "ophthalmology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-ophthalmology-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric ophthalmology referral?",
+    "answer": "The pediatric ophthalmology referral must go to the Dusk desk.",
+    "qrels": {
+      "ophthalmology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-ophthalmology-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric eye review referral go?",
+    "answer": "The pediatric ophthalmology referral must go to the Dusk desk.",
+    "qrels": {
+      "ophthalmology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-audiology-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult audiology referral?",
+    "answer": "The adult audiology referral must go to the Echo desk.",
+    "qrels": {
+      "audiology-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-audiology-adult-1",
+    "split": "test",
+    "question": "Where should a adult hearing review referral go?",
+    "answer": "The adult audiology referral must go to the Echo desk.",
+    "qrels": {
+      "audiology-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-audiology-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric audiology referral?",
+    "answer": "The pediatric audiology referral must go to the Wave desk.",
+    "qrels": {
+      "audiology-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-audiology-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric hearing review referral go?",
+    "answer": "The pediatric audiology referral must go to the Wave desk.",
+    "qrels": {
+      "audiology-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-rehabilitation-adult-0",
+    "split": "test",
+    "question": "Which desk receives the adult rehabilitation referral?",
+    "answer": "The adult rehabilitation referral must go to the Fern desk.",
+    "qrels": {
+      "rehabilitation-adult": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-rehabilitation-adult-1",
+    "split": "test",
+    "question": "Where should a adult mobility review referral go?",
+    "answer": "The adult rehabilitation referral must go to the Fern desk.",
+    "qrels": {
+      "rehabilitation-adult": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-rehabilitation-pediatric-0",
+    "split": "test",
+    "question": "Which desk receives the pediatric rehabilitation referral?",
+    "answer": "The pediatric rehabilitation referral must go to the Moss desk.",
+    "qrels": {
+      "rehabilitation-pediatric": 2
+    },
+    "category": "direct"
+  },
+  {
+    "id": "q-rehabilitation-pediatric-1",
+    "split": "test",
+    "question": "Where should a pediatric mobility review referral go?",
+    "answer": "The pediatric rehabilitation referral must go to the Moss desk.",
+    "qrels": {
+      "rehabilitation-pediatric": 2
+    },
+    "category": "paraphrase"
+  },
+  {
+    "id": "q-unknown-dental",
+    "split": "dev",
+    "question": "Which desk receives the adult dental referral?",
+    "answer": "",
+    "qrels": {},
+    "category": "unanswerable"
+  },
+  {
+    "id": "q-unknown-maternity",
+    "split": "dev",
+    "question": "Which desk receives the adult maternity referral?",
+    "answer": "",
+    "qrels": {},
+    "category": "unanswerable"
+  },
+  {
+    "id": "q-unknown-transplant",
+    "split": "test",
+    "question": "Which desk receives the adult transplant referral?",
+    "answer": "",
+    "qrels": {},
+    "category": "unanswerable"
+  },
+  {
+    "id": "q-unknown-emergency",
+    "split": "test",
+    "question": "Which desk receives the adult emergency referral?",
+    "answer": "",
+    "qrels": {},
+    "category": "unanswerable"
+  }
+]

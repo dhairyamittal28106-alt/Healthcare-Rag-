@@ -1,0 +1,24 @@
+{
+  "frozen_source_hashes_verified": true,
+  "challenge_hashes_verified": true,
+  "diagnostic_audit_topic_overlap": [],
+  "saved_predictions_rescored": 318,
+  "source_quote_citations_verified": 210,
+  "original_task_regression": {
+    "keyword": {
+      "correct": 52,
+      "total": 52,
+      "failures": []
+    },
+    "semantic": {
+      "correct": 52,
+      "total": 52,
+      "failures": []
+    },
+    "hybrid": {
+      "correct": 52,
+      "total": 52,
+      "failures": []
+    }
+  }
+}

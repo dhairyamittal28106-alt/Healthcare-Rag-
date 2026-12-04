@@ -1,0 +1,32 @@
+{
+  "exact_query_overlap": 0,
+  "relevant_document_id_overlap": [],
+  "test_queries_with_development_template": 26,
+  "test_query_count": 26,
+  "answerable_test_answers_with_development_template": 24,
+  "answerable_test_count": 24,
+  "test_relevant_documents_with_development_template": 12,
+  "test_relevant_document_count": 12,
+  "predictions_unchanged_after_gold_poisoning": true,
+  "original_exact_correct": 52,
+  "original_exact_total": 52,
+  "original_answer": "The adult diabetes referral must go to the Grove desk.",
+  "counterfactual_source_answer": "The adult diabetes referral must go to the Zircon desk.",
+  "counterfactual_followed_source": true,
+  "inference_imports": [
+    "import json",
+    "import math",
+    "import re",
+    "from collections import Counter",
+    "from dataclasses import dataclass",
+    "from pathlib import Path",
+    "import numpy as np",
+    "from sklearn.decomposition import TruncatedSVD",
+    "from sklearn.feature_extraction.text import TfidfVectorizer, ENGLISH_STOP_WORDS",
+    "from sklearn.preprocessing import normalize"
+  ],
+  "hardcoded_original_desk_names_in_inference": [],
+  "source_sha256": "0fcfbd21b49722c8c64fcd747f9b7b656bb7961351e926ef81458fc94b672e90",
+  "interpretation": "No direct answer lookup detected by source inspection and probes. Shared templates and schema-specialized logic remain strong structural overfitting. Corpus-visible test documents are normal retrieval indexing, not label leakage.",
+  "provenance_limit": "Original manifests hash data, not source, and there is no original committed code history. Earlier tuning/test separation cannot be independently established from final artifacts."
+}

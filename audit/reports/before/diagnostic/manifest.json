@@ -1,0 +1,23 @@
+{
+  "version": "before",
+  "split": "diagnostic",
+  "repeats": 9,
+  "retrieval_k": [
+    1,
+    3,
+    5
+  ],
+  "answer_context_k": 3,
+  "source_hash": "0fcfbd21b49722c8c64fcd747f9b7b656bb7961351e926ef81458fc94b672e90",
+  "evaluator_hash": "3a58f99fe7b7d2c9a5f4f45825435404eacc52ee6da0ca05bb24ef14e185e7f3",
+  "challenge_manifest_hash": "c00276ad8522e393f114d64e023819333264b133c578ed42fee0b2aadc2ae657",
+  "python": "3.13.11",
+  "numpy": "2.4.2",
+  "sklearn": "1.9.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "abstain_only_accuracy": 0.2,
+  "retrieval_metric_denominator": 18,
+  "seed": 42,
+  "timing": "Warm retrieval top5 + decision over top3; 9 repeats by default. Single process, not throughput. Build excluded.",
+  "cost": "Zero API cost; hardware and engineering unpriced."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "neurology-pediatric",
+  "topic": "neurology",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Neurology referral handbook\n\nThis fictional neurology service handles nerve review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The neurology referral handbook describes routing responsibilities.\n\nThe pediatric neurology referral must go to the Orbit desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric neurology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

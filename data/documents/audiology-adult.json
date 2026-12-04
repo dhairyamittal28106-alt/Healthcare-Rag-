@@ -1,0 +1,7 @@
+{
+  "id": "audiology-adult",
+  "topic": "audiology",
+  "cohort": "adult",
+  "status": "current",
+  "text": "# Audiology referral handbook\n\nThis fictional audiology service handles hearing review. Staff coordinate referral paperwork, appointments, records and scheduling for the adult population. The audiology referral handbook describes routing responsibilities.\n\nThe adult audiology referral must go to the Echo desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe adult audiology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

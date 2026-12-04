@@ -1,0 +1,8 @@
+{
+  "id": "billing",
+  "topic": "finance",
+  "cohort": "all",
+  "status": "current",
+  "aliases": [],
+  "text": "Billing directory\n\nThe Saffron desk processes cafeteria invoices. The Ruby desk name appears on the invoice example, not on a clinical referral policy."
+}

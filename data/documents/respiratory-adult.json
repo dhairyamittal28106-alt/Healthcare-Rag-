@@ -1,0 +1,7 @@
+{
+  "id": "respiratory-adult",
+  "topic": "respiratory",
+  "cohort": "adult",
+  "status": "current",
+  "text": "# Respiratory referral handbook\n\nThis fictional respiratory service handles lung review. Staff coordinate referral paperwork, appointments, records and scheduling for the adult population. The respiratory referral handbook describes routing responsibilities.\n\nThe adult respiratory referral must go to the Cloud desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe adult respiratory records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

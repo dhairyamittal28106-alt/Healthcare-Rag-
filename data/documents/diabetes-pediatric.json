@@ -1,0 +1,7 @@
+{
+  "id": "diabetes-pediatric",
+  "topic": "diabetes",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Diabetes referral handbook\n\nThis fictional diabetes service handles glucose monitoring. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The diabetes referral handbook describes routing responsibilities.\n\nThe pediatric diabetes referral must go to the Cedar desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric diabetes records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

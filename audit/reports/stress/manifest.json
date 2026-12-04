@@ -1,0 +1,8 @@
+{
+  "stage": "Post-freeze exploratory stress probes; no changes made in response.",
+  "questions_sha256": "d034d1596e99967b4dd215e4882cae853de38a6969fcfce5d3df6353c6c8329e",
+  "revision_sha256": "8dd5fd8e454f7ec8531c96e618efde0fcde86f21b0d2f97cbe4bae76afa19463",
+  "scorer_sha256": "3a58f99fe7b7d2c9a5f4f45825435404eacc52ee6da0ca05bb24ef14e185e7f3",
+  "repeats": 9,
+  "abstain_only_accuracy": 0.23076923076923078
+}

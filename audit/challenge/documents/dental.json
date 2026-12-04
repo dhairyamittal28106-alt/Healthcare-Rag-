@@ -1,0 +1,11 @@
+{
+  "id": "dental",
+  "topic": "dental",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [
+    "oral health",
+    "dental service"
+  ],
+  "text": "Dental intake note\n\nThe destination for adult dental referrals is the Linden desk. The intake team requires a case identifier. Clinic opening hours are not provided."
+}

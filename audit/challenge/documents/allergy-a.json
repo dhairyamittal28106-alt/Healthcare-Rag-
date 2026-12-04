@@ -1,0 +1,10 @@
+{
+  "id": "allergy-a",
+  "topic": "allergy",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [
+    "allergy clinic"
+  ],
+  "text": "Allergy circular 1\n\nThis fictional allergy service handles allergy review.\n\nThe adult allergy referral must go to the Hazel desk. The circular is current and has no supersession record."
+}

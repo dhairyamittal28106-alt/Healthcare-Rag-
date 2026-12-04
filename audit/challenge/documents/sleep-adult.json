@@ -1,0 +1,11 @@
+{
+  "id": "sleep-adult",
+  "topic": "sleep",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [
+    "sleep medicine",
+    "sleep review"
+  ],
+  "text": "Sleep clinic operations\n\nThis fictional sleep service handles sleep review.\n\nSend adult sleep referrals to the Indigo desk. Bring a completed intake form. Telephone details have not been published."
+}

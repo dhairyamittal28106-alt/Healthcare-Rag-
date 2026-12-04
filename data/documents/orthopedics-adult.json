@@ -1,0 +1,7 @@
+{
+  "id": "orthopedics-adult",
+  "topic": "orthopedics",
+  "cohort": "adult",
+  "status": "current",
+  "text": "# Orthopedics referral handbook\n\nThis fictional orthopedics service handles bone review. Staff coordinate referral paperwork, appointments, records and scheduling for the adult population. The orthopedics referral handbook describes routing responsibilities.\n\nThe adult orthopedics referral must go to the Maple desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe adult orthopedics records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

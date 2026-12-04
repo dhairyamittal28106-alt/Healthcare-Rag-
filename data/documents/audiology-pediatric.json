@@ -1,0 +1,7 @@
+{
+  "id": "audiology-pediatric",
+  "topic": "audiology",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Audiology referral handbook\n\nThis fictional audiology service handles hearing review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The audiology referral handbook describes routing responsibilities.\n\nThe pediatric audiology referral must go to the Wave desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric audiology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

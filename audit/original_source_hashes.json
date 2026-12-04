@@ -1,0 +1,17 @@
+[
+  {
+    "Algorithm": "SHA256",
+    "Hash": "0FCFBD21B49722C8C64FCD747F9B7B656BB7961351E926EF81458FC94B672E90",
+    "Path": "D:\\Desktop\\healthcare-rag-lab\\raglab\\core.py"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "F9FCF6D21E0910F0DF67E887DC578B912E174EDAE35F69A64823878B18DFE746",
+    "Path": "D:\\Desktop\\healthcare-rag-lab\\raglab\\data.py"
+  },
+  {
+    "Algorithm": "SHA256",
+    "Hash": "B1EB0ED7034632DA5084E509FB2D5DC03806574F7E093B117C659ABBD4BB57B4",
+    "Path": "D:\\Desktop\\healthcare-rag-lab\\raglab\\evaluate.py"
+  }
+]

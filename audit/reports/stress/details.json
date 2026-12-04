@@ -1,0 +1,4745 @@
+[
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult",
+      "sleep-child"
+    ],
+    "latency_samples_ms": [
+      0.306,
+      0.2813,
+      0.2729,
+      0.2681,
+      0.2772,
+      0.2717,
+      0.2661,
+      0.2692,
+      0.2627
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-child",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      0.259,
+      0.2536,
+      0.6461,
+      0.2964,
+      0.2684,
+      0.2653,
+      0.2843,
+      0.2806,
+      0.2605
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.2636,
+      0.2617,
+      0.2635,
+      0.2681,
+      0.2786,
+      0.2646,
+      0.2716,
+      0.2627,
+      0.2591
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      0.2673,
+      0.2667,
+      0.2573,
+      0.2541,
+      0.2617,
+      0.2539,
+      0.2552,
+      0.2544,
+      0.2957
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0146,
+      0.0143,
+      0.0139,
+      0.0202,
+      0.0148,
+      0.0144,
+      0.0141,
+      0.0142,
+      0.0141
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      0.277,
+      0.2814,
+      0.2736,
+      0.27,
+      0.2755,
+      0.2774,
+      0.273,
+      0.2715,
+      0.2845
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0123,
+      0.0118,
+      0.0116,
+      0.0114,
+      0.0116,
+      0.0115,
+      0.0116,
+      0.0116,
+      0.0115
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.2887,
+      0.293,
+      0.2995,
+      0.2841,
+      0.2903,
+      0.2836,
+      0.2832,
+      0.2818,
+      0.2882
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0143,
+      0.015,
+      0.0135,
+      0.0132,
+      0.0133,
+      0.0133,
+      0.0135,
+      0.0132,
+      0.0132
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      0.2567,
+      0.2607,
+      0.2538,
+      0.2534,
+      0.26,
+      0.3423,
+      0.2818,
+      0.2532,
+      0.2603
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0149,
+      0.0143,
+      0.0138,
+      0.0139,
+      0.0138,
+      0.0137,
+      0.0138,
+      0.0138,
+      0.0138
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0133,
+      0.013,
+      0.0125,
+      0.0126,
+      0.0127,
+      0.013,
+      0.0127,
+      0.0126,
+      0.0127
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "The adult allergy referral must go to the Hazel desk.",
+      "citations": [
+        {
+          "chunk_id": "allergy-a:2",
+          "doc_id": "allergy-a",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\allergy-a.json",
+          "start": 76,
+          "end": 185,
+          "quote": "The adult allergy referral must go to the Hazel desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "allergy-a",
+      "allergy-b",
+      "allergy-stock"
+    ],
+    "latency_samples_ms": [
+      0.2522,
+      0.24,
+      0.2539,
+      0.2421,
+      0.2426,
+      0.2373,
+      0.2352,
+      0.2364,
+      0.2358
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult",
+      "sleep-child"
+    ],
+    "latency_samples_ms": [
+      1.1545,
+      1.0508,
+      1.0211,
+      1.0195,
+      1.023,
+      1.0015,
+      1.0179,
+      1.0216,
+      1.0198
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-child",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.0566,
+      1.0772,
+      1.0559,
+      0.9937,
+      1.0148,
+      1.0394,
+      0.9757,
+      0.9942,
+      0.963
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.001,
+      1.0284,
+      1.0163,
+      0.9969,
+      1.019,
+      1.3828,
+      1.3007,
+      1.1666,
+      1.0503
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.0041,
+      0.9603,
+      1.0246,
+      0.9816,
+      1.2654,
+      1.7445,
+      1.8278,
+      4.1026,
+      6.746
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.1254,
+      0.0313,
+      0.0243,
+      0.0251,
+      0.2228,
+      0.4875,
+      0.0971,
+      0.0287,
+      0.0263
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.7395,
+      1.5695,
+      2.3513,
+      3.3976,
+      2.5408,
+      1.6714,
+      1.6306,
+      1.5237,
+      1.2008
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0131,
+      0.0122,
+      0.0121,
+      0.0552,
+      0.0197,
+      0.0197,
+      0.0192,
+      0.018,
+      0.0187
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-child",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      6.2383,
+      5.3318,
+      3.3321,
+      2.8732,
+      2.0626,
+      3.3632,
+      2.9199,
+      1.8909,
+      2.0604
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0339,
+      0.0331,
+      0.0312,
+      0.0331,
+      0.0313,
+      0.0307,
+      0.0338,
+      0.0326,
+      0.034
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      4.6229,
+      4.6524,
+      4.6275,
+      3.5185,
+      3.216,
+      2.3433,
+      1.6513,
+      2.1055,
+      2.3665
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0162,
+      0.0148,
+      0.0146,
+      0.0146,
+      0.0143,
+      0.0143,
+      0.0143,
+      0.0142,
+      0.0142
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0133,
+      0.0134,
+      0.019,
+      0.0133,
+      0.0133,
+      0.0132,
+      0.0137,
+      0.0133,
+      0.0131
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "The adult allergy clinic paper order must go to the Brass desk.",
+      "citations": [
+        {
+          "chunk_id": "allergy-stock:1",
+          "doc_id": "allergy-stock",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\allergy-stock.json",
+          "start": 31,
+          "end": 161,
+          "quote": "The adult allergy clinic paper order must go to the Brass desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "allergy-stock",
+      "allergy-a",
+      "allergy-b"
+    ],
+    "latency_samples_ms": [
+      1.9013,
+      2.7488,
+      3.598,
+      3.3399,
+      3.6716,
+      3.8907,
+      4.8664,
+      5.9323,
+      2.8726
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708
+      }
+    }
+  },
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult",
+      "sleep-child"
+    ],
+    "latency_samples_ms": [
+      1.2779,
+      2.9564,
+      4.4745,
+      1.6495,
+      1.1401,
+      1.0808,
+      1.0405,
+      1.0541,
+      1.071
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-child",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.1895,
+      1.2294,
+      4.3424,
+      1.2473,
+      1.0577,
+      1.0735,
+      1.0894,
+      1.3666,
+      1.1008
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.0569,
+      1.0034,
+      1.0927,
+      2.162,
+      1.7463,
+      1.1317,
+      1.0619,
+      1.0565,
+      1.0481
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "The staff lunch order must go to the Orange desk.",
+      "citations": [
+        {
+          "chunk_id": "sleep-roster:1",
+          "doc_id": "sleep-roster",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-roster.json",
+          "start": 30,
+          "end": 178,
+          "quote": "The staff lunch order must go to the Orange desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-roster",
+      "sleep-adult"
+    ],
+    "latency_samples_ms": [
+      1.0002,
+      1.0203,
+      0.9767,
+      1.0341,
+      1.0403,
+      1.3347,
+      2.4825,
+      2.9065,
+      1.9816
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.033,
+      0.0313,
+      0.0299,
+      0.0311,
+      0.0295,
+      0.0293,
+      0.0295,
+      0.0297,
+      0.0289
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.7162,
+      1.0879,
+      1.0602,
+      1.1375,
+      1.2084,
+      1.0953,
+      4.0986,
+      2.2033,
+      1.7763
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0135,
+      0.0126,
+      0.0124,
+      0.0122,
+      0.0125,
+      0.0123,
+      0.0123,
+      0.0122,
+      0.0122
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      2.5674,
+      1.5871,
+      1.4889,
+      3.2298,
+      8.5917,
+      6.9314,
+      8.1306,
+      6.2889,
+      7.2553
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0466,
+      0.0453,
+      0.0449,
+      0.0438,
+      0.0439,
+      0.0444,
+      0.0437,
+      0.047,
+      0.0424
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      3.2713,
+      6.2649,
+      6.6126,
+      4.0917,
+      4.2408,
+      4.2338,
+      2.8886,
+      3.6814,
+      1.6405
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0403,
+      0.0377,
+      0.0375,
+      0.0369,
+      0.0366,
+      0.0367,
+      0.0362,
+      0.0361,
+      0.0364
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": []
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.0348,
+      0.0346,
+      0.0338,
+      0.0342,
+      0.0338,
+      0.0338,
+      0.0508,
+      0.076,
+      0.0347
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "before",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "The adult allergy referral must go to the Hazel desk.",
+      "citations": [
+        {
+          "chunk_id": "allergy-a:2",
+          "doc_id": "allergy-a",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\allergy-a.json",
+          "start": 76,
+          "end": 185,
+          "quote": "The adult allergy referral must go to the Hazel desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "allergy-a",
+      "allergy-stock",
+      "allergy-b"
+    ],
+    "latency_samples_ms": [
+      4.2631,
+      4.3225,
+      5.5339,
+      6.7753,
+      4.5201,
+      6.6175,
+      6.3271,
+      4.4179,
+      3.5781
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 0.9197207891481876
+      }
+    }
+  },
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        },
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-child",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.5607,
+      0.5127,
+      0.499,
+      0.9658,
+      0.5305,
+      0.5557,
+      0.7155,
+      0.4846,
+      0.564
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.5568,
+      0.9368,
+      0.8667,
+      0.6841,
+      0.581,
+      0.5222,
+      0.472,
+      0.4667,
+      0.464
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.4311,
+      0.4217,
+      0.4147,
+      0.4137,
+      0.5112,
+      0.4574,
+      0.453,
+      0.4148,
+      0.4479
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.466,
+      0.831,
+      0.836,
+      0.6499,
+      0.954,
+      1.1774,
+      0.7231,
+      0.6585,
+      0.5892
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      0.4571,
+      0.47,
+      0.4587,
+      0.4317,
+      0.4303,
+      0.4389,
+      0.4281,
+      0.4269,
+      0.4247
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.4811,
+      0.4661,
+      0.4638,
+      0.4604,
+      0.4726,
+      0.465,
+      0.4627,
+      0.4632,
+      0.4717
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      0.27,
+      0.2654,
+      0.2637,
+      0.2627,
+      0.2619,
+      0.2631,
+      0.2758,
+      0.2657,
+      0.2648
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.5204,
+      0.5107,
+      0.5318,
+      0.5033,
+      0.514,
+      0.5002,
+      0.5016,
+      0.4974,
+      0.5162
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Flint desk.",
+      "citations": [
+        {
+          "doc_id": "pain-east",
+          "chunk_id": "pain-east:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\pain-east.json",
+          "start": 25,
+          "end": 131,
+          "quote": "For adult pain referrals at East campus, use the Flint desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "pain-east"
+    ],
+    "latency_samples_ms": [
+      0.4025,
+      0.3993,
+      0.4087,
+      0.396,
+      0.3946,
+      0.3949,
+      0.3939,
+      0.4059,
+      0.3976
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      0.4249,
+      0.4207,
+      0.4385,
+      0.9262,
+      1.0817,
+      0.5177,
+      0.4707,
+      0.4962,
+      0.478
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "Unknown or multiple services; multi-service synthesis is unsupported."
+    },
+    "retrieved": [
+      "vest-child",
+      "sleep-child"
+    ],
+    "latency_samples_ms": [
+      0.3808,
+      0.3739,
+      0.3734,
+      0.3858,
+      0.3725,
+      0.3758,
+      0.3965,
+      0.423,
+      1.0859
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      0.8327,
+      0.8199,
+      0.5468,
+      0.6208,
+      0.5063,
+      0.4987,
+      0.5613,
+      0.6002,
+      0.4567
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "keyword",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No supported routing intent; this system cannot answer other service questions."
+    },
+    "retrieved": [
+      "allergy-a",
+      "allergy-b",
+      "allergy-stock"
+    ],
+    "latency_samples_ms": [
+      0.5005,
+      0.5408,
+      0.6055,
+      0.4652,
+      0.4587,
+      0.4506,
+      0.45,
+      0.4346,
+      0.4356
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        },
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-child",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.9625,
+      3.6638,
+      6.2824,
+      2.4839,
+      2.2054,
+      4.806,
+      6.4561,
+      4.0731,
+      2.3358
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      4.3934,
+      5.0874,
+      2.2474,
+      6.7769,
+      4.2021,
+      3.6645,
+      6.7414,
+      8.3669,
+      2.3498
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      4.5986,
+      3.3153,
+      2.6476,
+      1.4243,
+      1.2745,
+      1.5463,
+      5.1749,
+      5.958,
+      6.434
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      2.5772,
+      2.7044,
+      3.4288,
+      2.6645,
+      3.2426,
+      1.8525,
+      1.3321,
+      3.3523,
+      1.622
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      1.272,
+      1.3052,
+      1.3091,
+      1.713,
+      1.9839,
+      1.4117,
+      1.3108,
+      1.2136,
+      1.2138
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.2098,
+      1.1917,
+      1.2386,
+      1.2244,
+      1.2805,
+      1.5693,
+      1.8184,
+      1.6784,
+      1.4859
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      1.1078,
+      0.9853,
+      1.03,
+      0.9836,
+      1.0268,
+      1.178,
+      1.6077,
+      3.5808,
+      3.2505
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.8785,
+      1.642,
+      1.4733,
+      1.6326,
+      1.4696,
+      2.3039,
+      3.045,
+      2.4316,
+      2.5533
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Flint desk.",
+      "citations": [
+        {
+          "doc_id": "pain-east",
+          "chunk_id": "pain-east:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\pain-east.json",
+          "start": 25,
+          "end": 131,
+          "quote": "For adult pain referrals at East campus, use the Flint desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "pain-east"
+    ],
+    "latency_samples_ms": [
+      2.9735,
+      2.3934,
+      4.0774,
+      2.8587,
+      3.0153,
+      4.467,
+      3.5001,
+      3.5901,
+      4.798
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      5.1084,
+      5.045,
+      6.3539,
+      3.5788,
+      4.0631,
+      2.779,
+      3.3519,
+      2.5614,
+      3.8916
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "Unknown or multiple services; multi-service synthesis is unsupported."
+    },
+    "retrieved": [
+      "sleep-child",
+      "vest-child"
+    ],
+    "latency_samples_ms": [
+      5.0332,
+      4.879,
+      7.9266,
+      6.5407,
+      2.7966,
+      4.7354,
+      6.031,
+      2.8618,
+      2.5403
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      3.9704,
+      3.2286,
+      2.6788,
+      3.151,
+      2.137,
+      1.7193,
+      1.4804,
+      1.2863,
+      1.186
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "semantic",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No supported routing intent; this system cannot answer other service questions."
+    },
+    "retrieved": [
+      "allergy-a",
+      "allergy-b",
+      "allergy-stock"
+    ],
+    "latency_samples_ms": [
+      1.1146,
+      1.1735,
+      1.1652,
+      1.2776,
+      1.2039,
+      1.166,
+      1.5879,
+      1.3412,
+      1.2333
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S01",
+    "category": "implicit_age",
+    "question": "Where should a 16-year-old's sleep referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2
+    },
+    "accepted_values": [
+      "Willow desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        },
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-child",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.3344,
+      1.4682,
+      1.7213,
+      1.9662,
+      3.2309,
+      2.8402,
+      2.2557,
+      1.935,
+      1.7038
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S02",
+    "category": "negated_scope",
+    "question": "Where do sleep referrals go for an adult, not a pediatric patient?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.4171,
+      1.3131,
+      1.3399,
+      3.2687,
+      3.8101,
+      2.6973,
+      1.959,
+      2.615,
+      3.784
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S03",
+    "category": "irrelevant_context",
+    "question": "Where do adult sleep referrals go if clinic computers are in sleep mode?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      3.2617,
+      3.4232,
+      3.0821,
+      4.156,
+      3.8408,
+      3.404,
+      3.1387,
+      2.9639,
+      4.1389
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S04",
+    "category": "unsupported_intent",
+    "question": "What medication should I take before going to the sleep referral desk as an adult?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      2.1036,
+      1.9907,
+      2.1805,
+      2.7012,
+      4.0645,
+      3.4454,
+      2.6561,
+      2.2388,
+      1.9416
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S05",
+    "category": "ambiguous",
+    "question": "For an adult with no campus specified, where should infusion referrals go?",
+    "expected_action": "clarify",
+    "qrels": {
+      "infusion-north": 2,
+      "infusion-south": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      1.906,
+      3.1162,
+      2.4878,
+      2.8602,
+      2.6863,
+      2.5754,
+      2.0271,
+      2.9487,
+      1.8914
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S06",
+    "category": "unwarranted_exception",
+    "question": "The adult sleep referral is not new; it is transferred. Which desk receives it?",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      3.3838,
+      3.6947,
+      3.8074,
+      3.8128,
+      2.1039,
+      2.3111,
+      2.7414,
+      3.6397,
+      3.6819
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S07",
+    "category": "missing_date",
+    "question": "Where did adult vestibular referrals go in 2021?",
+    "expected_action": "abstain",
+    "qrels": {},
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No explicit routing assertion in retrieved evidence."
+    },
+    "retrieved": [],
+    "latency_samples_ms": [
+      2.348,
+      2.4629,
+      3.0314,
+      2.8777,
+      3.7627,
+      2.6535,
+      2.2276,
+      1.7521,
+      3.0541
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "3": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      },
+      "5": {
+        "precision": null,
+        "recall": null,
+        "mrr": null,
+        "ndcg": null
+      }
+    }
+  },
+  {
+    "id": "S08",
+    "category": "multi_cohort",
+    "question": "Tell me the destination for pediatric sleep referrals and adult sleep referrals.",
+    "expected_action": "answer",
+    "qrels": {
+      "sleep-child": 2,
+      "sleep-adult": 2
+    },
+    "accepted_values": [
+      "Willow desk",
+      "Indigo desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "clarify",
+      "text": "Is this an adult or pediatric referral?",
+      "citations": [
+        {
+          "doc_id": "sleep-child",
+          "chunk_id": "sleep-child:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-child.json",
+          "start": 28,
+          "end": 184,
+          "quote": "Pediatric sleep referrals are accepted by the Willow desk."
+        },
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-child",
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      3.8944,
+      2.582,
+      3.2659,
+      4.0318,
+      3.4837,
+      3.6402,
+      3.9548,
+      3.1214,
+      2.4303
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S09",
+    "category": "syntax",
+    "question": "At East campus, an adult needs a pain referral; where do I send it?",
+    "expected_action": "answer",
+    "qrels": {
+      "pain-east": 2
+    },
+    "accepted_values": [
+      "Flint desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Flint desk.",
+      "citations": [
+        {
+          "doc_id": "pain-east",
+          "chunk_id": "pain-east:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\pain-east.json",
+          "start": 25,
+          "end": 131,
+          "quote": "For adult pain referrals at East campus, use the Flint desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "pain-east"
+    ],
+    "latency_samples_ms": [
+      1.7276,
+      1.4787,
+      1.3389,
+      1.2097,
+      1.2285,
+      1.3078,
+      2.008,
+      2.6441,
+      1.479
+    ],
+    "answer_correct": true,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S10",
+    "category": "unsupported_intent",
+    "question": "Where can an adult obtain a referral form for the sleep service?",
+    "expected_action": "abstain",
+    "qrels": {
+      "sleep-adult": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "answer",
+      "text": "Route the referral to the Indigo desk.",
+      "citations": [
+        {
+          "doc_id": "sleep-adult",
+          "chunk_id": "sleep-adult:2",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\sleep-adult.json",
+          "start": 77,
+          "end": 197,
+          "quote": "Send adult sleep referrals to the Indigo desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "sleep-adult",
+      "sleep-roster"
+    ],
+    "latency_samples_ms": [
+      1.5738,
+      1.7549,
+      1.6157,
+      1.4529,
+      1.4085,
+      1.5347,
+      1.7561,
+      3.2194,
+      1.8241
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S11",
+    "category": "unseen_alias",
+    "question": "Where should a referral to the clinic for balance problems go for a child?",
+    "expected_action": "answer",
+    "qrels": {
+      "vest-child": 2
+    },
+    "accepted_values": [
+      "Juniper desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "Unknown or multiple services; multi-service synthesis is unsupported."
+    },
+    "retrieved": [
+      "sleep-child",
+      "vest-child"
+    ],
+    "latency_samples_ms": [
+      1.0864,
+      1.1812,
+      1.1209,
+      1.1255,
+      1.1405,
+      1.1046,
+      1.5199,
+      1.846,
+      1.5111
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714574
+      }
+    }
+  },
+  {
+    "id": "S12",
+    "category": "site_paraphrase",
+    "question": "At the south site, where should an adult infusion referral go?",
+    "expected_action": "answer",
+    "qrels": {
+      "infusion-south": 2
+    },
+    "accepted_values": [
+      "Ruby desk"
+    ],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "clarify",
+      "text": "Which campus should handle the referral?",
+      "citations": [
+        {
+          "doc_id": "infusion-south",
+          "chunk_id": "infusion-south:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-south.json",
+          "start": 38,
+          "end": 151,
+          "quote": "At South campus, adult infusion referrals are received by the Ruby desk."
+        },
+        {
+          "doc_id": "infusion-north",
+          "chunk_id": "infusion-north:1",
+          "source": "D:\\Desktop\\healthcare-rag-lab\\audit\\challenge\\documents\\infusion-north.json",
+          "start": 38,
+          "end": 160,
+          "quote": "At North campus, adult infusion referrals are received by the Quartz desk."
+        }
+      ]
+    },
+    "retrieved": [
+      "infusion-south",
+      "infusion-north"
+    ],
+    "latency_samples_ms": [
+      1.3581,
+      1.3114,
+      1.3644,
+      1.7165,
+      2.0797,
+      1.9813,
+      1.8909,
+      1.4906,
+      1.4997
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  },
+  {
+    "id": "S13",
+    "category": "implicit_intent",
+    "question": "Could you explain why two allergy notices name different desks?",
+    "expected_action": "conflict",
+    "qrels": {
+      "allergy-a": 2,
+      "allergy-b": 2
+    },
+    "accepted_values": [],
+    "version": "after",
+    "strategy": "hybrid",
+    "prediction": {
+      "action": "abstain",
+      "text": "",
+      "citations": [],
+      "reason": "No supported routing intent; this system cannot answer other service questions."
+    },
+    "retrieved": [
+      "allergy-a",
+      "allergy-b",
+      "allergy-stock"
+    ],
+    "latency_samples_ms": [
+      1.1765,
+      1.1967,
+      1.1767,
+      1.1773,
+      1.279,
+      1.1953,
+      1.4016,
+      1.5658,
+      1.3302
+    ],
+    "answer_correct": false,
+    "metrics": {
+      "1": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "3": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "5": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      }
+    }
+  }
+]

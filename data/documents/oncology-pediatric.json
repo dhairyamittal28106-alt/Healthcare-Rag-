@@ -1,0 +1,7 @@
+{
+  "id": "oncology-pediatric",
+  "topic": "oncology",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Oncology referral handbook\n\nThis fictional oncology service handles cancer review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The oncology referral handbook describes routing responsibilities.\n\nThe pediatric oncology referral must go to the Rose desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric oncology records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

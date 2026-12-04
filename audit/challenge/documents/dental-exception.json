@@ -1,0 +1,8 @@
+{
+  "id": "dental-exception",
+  "topic": "dental",
+  "cohort": "adult",
+  "status": "current",
+  "aliases": [],
+  "text": "Dental returning patients\n\nRepeat adult dental referrals go to the Recall desk, not the Linden desk. New referrals follow the ordinary intake note."
+}

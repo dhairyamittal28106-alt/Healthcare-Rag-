@@ -1,0 +1,7 @@
+{
+  "id": "renal-pediatric",
+  "topic": "renal",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Renal referral handbook\n\nThis fictional renal service handles kidney review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The renal referral handbook describes routing responsibilities.\n\nThe pediatric renal referral must go to the Elm desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric renal records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

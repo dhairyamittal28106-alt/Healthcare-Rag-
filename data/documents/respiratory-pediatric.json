@@ -1,0 +1,7 @@
+{
+  "id": "respiratory-pediatric",
+  "topic": "respiratory",
+  "cohort": "pediatric",
+  "status": "current",
+  "text": "# Respiratory referral handbook\n\nThis fictional respiratory service handles lung review. Staff coordinate referral paperwork, appointments, records and scheduling for the pediatric population. The respiratory referral handbook describes routing responsibilities.\n\nThe pediatric respiratory referral must go to the Sky desk. Include the synthetic case identifier on the referral. This routing rule applies to new appointments.\n\nThe pediatric respiratory records team logs received paperwork in the training register. No real patient information is used. This is a fictional administrative exercise."
+}

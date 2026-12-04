@@ -17,7 +17,14 @@ def main():
             parts = PureWindowsPath(item['Path']).parts
             project_offset = parts.index('healthcare-rag-lab') + 1
             path = ROOT.joinpath(*parts[project_offset:])
+            # The historical scorer is archived byte-for-byte; the live evaluator
+            # only adds cross-platform resolution of frozen manifest paths.
+            if path == ROOT/'audit/evaluate_challenge.py':
+                path = ROOT/'audit/frozen_evaluate_challenge.py'
             assert hashlib.sha256(path.read_bytes()).hexdigest().upper() == item['Hash'], path
+    portability = json.loads((ROOT/'audit/portability_manifest.json').read_text())
+    for name, expected in portability['files'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest() == expected, name
     documents = {d['id']:d for p in (DATA/'documents').glob('*.json') for d in [json.loads(p.read_text())]}
     cases = json.loads((DATA/'questions.json').read_text())
     for case in cases:

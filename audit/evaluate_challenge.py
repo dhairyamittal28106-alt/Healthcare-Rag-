@@ -7,7 +7,7 @@ import platform
 import re
 import time
 from collections import Counter
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 import numpy as np
 import sklearn
@@ -24,7 +24,7 @@ def digest(path):
 def verify_dataset():
     manifest = json.loads((DATA/'manifest.json').read_text())
     for filename, expected in manifest['files'].items():
-        if digest(DATA/filename) != expected:
+        if digest(DATA.joinpath(*PureWindowsPath(filename).parts)) != expected:
             raise ValueError(f'Frozen challenge changed: {filename}')
 
 

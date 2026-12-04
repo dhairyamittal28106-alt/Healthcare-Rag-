@@ -177,6 +177,8 @@ Reruns overwrite the corresponding reports. Copy reports before new experiments,
 
 Reports include timing samples, predictions, citations, metrics, hashes, and runtime versions. Historical source paths identify the original Windows run; the verifier resolves frozen source hashes against the current checkout. Git preserves exact bytes so hashes survive cloning. Latency varies with hardware/load and is not a production throughput estimate.
 
+The historical evaluator is preserved byte-for-byte in `audit/frozen_evaluate_challenge.py`. The live evaluator only changes how Windows manifest paths are resolved on other platforms; scoring and inference are unchanged. `audit/portability_manifest.json` records the packaged versions. Historical report hashes refer to the frozen snapshot.
+
 ## Repository layout
 
 ```text

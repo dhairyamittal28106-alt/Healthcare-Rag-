@@ -1,0 +1,7 @@
+{
+  "reason": "Packaging-only fix: resolve historical Windows manifest paths on Linux. Inference and scoring definitions unchanged. Historical evaluator snapshot preserves original report hashes.",
+  "files": {
+    "audit/evaluate_challenge.py": "a26387875f90c7ff3b436bdc6f6f7746b40badbdc74638f35cb54b1e8ccb4d2d",
+    "audit/frozen_evaluate_challenge.py": "3a58f99fe7b7d2c9a5f4f45825435404eacc52ee6da0ca05bb24ef14e185e7f3"
+  }
+}
